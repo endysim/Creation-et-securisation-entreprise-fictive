@@ -1,4 +1,4 @@
-# Création et sécurisation d'une entreprise fictive – Active Directory
+# Création et sécurisation d'une entreprise fictive - Active Directory
 
 ## Présentation du projet
 
